@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-agri-green: #2D5A27;
+  --color-agri-light-green: #E8F5E9;
+  --color-agri-orange: #FFB74D;
+  --color-agri-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-agri-white text-slate-800;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl rounded-2xl;
+}
+
+.btn-primary {
+  @apply bg-agri-green text-white px-6 py-3 rounded-full font-medium transition-all hover:bg-agri-green/90 hover:shadow-lg active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-agri-orange text-white px-6 py-3 rounded-full font-medium transition-all hover:bg-agri-orange/90 hover:shadow-lg active:scale-95;
+}

@@ -1,0 +1,7 @@
+{
+  "name": "FruitGuard AI",
+  "description": "Automated Detection and Assessment of Fruit Damage Using Machine Learning",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
